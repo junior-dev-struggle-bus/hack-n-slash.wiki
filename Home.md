@@ -87,6 +87,7 @@ Add ability to move with wasd
 	-Additional Bags
 	-Which items stack
 		-How big of stack for which items
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/3.jpg)
 	
 # Add auction house
 	-Search Section
@@ -238,6 +239,7 @@ Add ability to move with wasd
 	-Account security question
 	-Account security questions answer
 	-Human verification box
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/1.jpg)
 	
 
 # Add spawn point after player logs in
@@ -287,6 +289,7 @@ Add ability to move with wasd
 		-Add trade inventory for players to add items to
 		-make items left clickable or drag-able to trade inventory for trading
 		-Add box to enter money amount to trade
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/2.jpg)
 		
 # Add Clans and Guilds
 	-Add npc to create both
@@ -496,10 +499,7 @@ Add ability to move with wasd
 	
 # Make pets like black & white
 
-![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/1.jpg)
 
-![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/2.jpg)
-
-![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/3.jpg)
+# Make player GUI ingame to look like this
 
 ![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/4.jpg)
