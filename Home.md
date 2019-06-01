@@ -5,7 +5,7 @@ Should not be able to walk through walls
 Walk to mouse when held down
 Add ability to move with wasd
 
-Add Items
+# Add Items
 	-Weapons
 		-Swords
 			-One Hand Swords
@@ -82,13 +82,13 @@ Add Items
 		-Rings
 				-Add enchantments
 	
-Add inventory
+# Add inventory
 	-Max slots
 	-Additional Bags
 	-Which items stack
 		-How big of stack for which items
 	
-Add auction house
+# Add auction house
 	-Search Section
 	-Current for sale/bid section
 	-Complete auction history section
@@ -106,7 +106,7 @@ Add auction house
 		-Search tab
 		-Current for sale/bid tab
 		-Complete tab
-Add skills
+# Add skills
 	-Mage
    	 -Thunderbolt
    	 -Intelligence buff
@@ -117,7 +117,7 @@ Add skills
    	 -Stamina buff
    	 -Spirit buff
    	 -Heal
-Add attributes
+# Add attributes
 	-Strength
 		-Boosts melee attack damage
 		-requirement for certain melee weapons *ie two handed*
@@ -134,12 +134,12 @@ Add attributes
 		-Boosts dodge rate
 		-Boosts crit chance
 	
-Add damage
+# Add damage
 	-Min/max base damage
 	-Bonus damage from items
 	-Bonus damage from attributes
 	
-Add flags/modes IE pvp mode on pvp mode off
+# Add flags/modes IE pvp mode on pvp mode off
 	-Pvp on
 		-Attackable by all
 			-IE everyone including pvp off players which triggers pvp on
@@ -147,7 +147,7 @@ Add flags/modes IE pvp mode on pvp mode off
 	-Pvp off
 		-Unable to attack others but is able to be attacked by pvp on players if in pvp enabled zone
 		
-Add Options
+# Add Options
 	-gameplay
 		-customizable avatar image
 		-text settings
@@ -159,9 +159,9 @@ Add Options
 	-video settings
 		-possible video settings such as anti aliasing
 		
-Add avatar animations for walking/attacking
-Add Terms of service contract
-Add Sound effects
+# Add avatar animations for walking/attacking
+# Add Terms of service contract
+# Add Sound effects
 	-Spell sounds
 	-Levelup sounds
 		-just a thought :P
@@ -170,14 +170,14 @@ Add Sound effects
 	-Low health sounds
 	-Health from low to full sounds
 	
-Add monsters
+# Add monsters
 	-Dungeon monsters
 	-Quest specific monsters
 	-Roaming monsters *zone specific*
 	-Add gold drop to monsters
 	-Add item drop to monsters
 	
-Add quests
+# Add quests
 	-Solo quests
 	-Group quests
 	-Clan quests
@@ -185,7 +185,7 @@ Add quests
 	-Daily quests
 	-Event quests
 	
-Add npcs
+# Add npcs
 	-Vendors
 		-Armor vendor
 		-Weapon vendor
@@ -203,7 +203,7 @@ Add npcs
 		-Main city to player city
 		-Player city to main city
 	
-Add dungeons
+# Add dungeons
 	-Different difficulty dungeons
 		-Solo dungeons
 		-Group dungeons
@@ -211,15 +211,15 @@ Add dungeons
 		-Guild dungeons
 		-Event dungeons
 
-Add login/logout buttons
+# Add login/logout buttons
 	-Login button
 	-Logout button
 	-Remember account name button
 
-Add Level/map editor
-Add Tile Editor
+# Add Level/map editor
+# Add Tile Editor
 
-Add website
+# Add website
 	-Tabs
 		-Forums page
 		-Registration page
@@ -231,7 +231,7 @@ Add website
 			-Add wiki and walkthroughs
 		-Custom support page
 		
-Add account creator
+# Add account creator
 	-Account name
 	-Account email
 	-Account password
@@ -240,10 +240,10 @@ Add account creator
 	-Human verification box
 	
 
-Add spawn point after player logs in
+# Add spawn point after player logs in
 	-Either a graveyard near/in the current location of death or in a nearby city
 	
-Add classes
+# Add classes
 	-Mage
 		-Buffs
 			-Intelligence buff
@@ -256,7 +256,7 @@ Add classes
 			-Spirit Buff
 		
 	
-Add Wager items/money for pvp
+# Add Wager items/money for pvp
 	-Add clan and guild pvp with item/money wager
 	-Button to initiate wager pvp
 		-Add accept button
@@ -265,12 +265,12 @@ Add Wager items/money for pvp
 			-Make items left clickable to add to Wager pvp inventory
 			-Make box for each side to enter money being wagered *if any*
 			-Make accept button for each side
-				-If either changes something after one side has accepted the terms uncheck the accept and make both parties hit accept again
+				-If either changes something after one side has accepted the terms uncheck the accept and # make both parties hit accept again
 		-Add decline button
 			-Wager pvp canceled if clicked by either player
 				-Put cooldown timer if declined *30 seconds at least*
 
-Add Clans and Guilds
+# Add Clans and Guilds
 	-Clans
 		-max player limit of 50
 		-Add castle for
@@ -281,14 +281,14 @@ Add Clans and Guilds
 		
 
 
-Add Sheckles Currency
+# Add Sheckles Currency
 	-Add starting amount for new players *if any*
 	-Add trader button for player to player trading
 		-Add trade inventory for players to add items to
 		-make items left clickable or drag-able to trade inventory for trading
 		-Add box to enter money amount to trade
 		
-Add Clans and Guilds
+# Add Clans and Guilds
 	-Add npc to create both
 		-Add requirements to create either *if any*
 		-Add questions while making
@@ -311,7 +311,7 @@ Add Clans and Guilds
 	-Add invite button for guild/clan
 		-Set requirements for use of this button
 		
-Add clan and guild elections
+# Add clan and guild elections
 	-Add a mandatory election for clan and guilds
 		-Election to occur once a month at the start of each new month
 			-Set criteria for voting
@@ -319,7 +319,7 @@ Add clan and guild elections
 				-# of votes needed for election to go through
 				-% of votes needed to be elected
 		
-Add clan and guild rank system
+# Add clan and guild rank system
 	-Clan
 		-President/Leader
 			-Power to kick/invite/make ranks/delete ranks/Set motd/Set news
@@ -331,30 +331,30 @@ Add clan and guild rank system
 		-Recruit
 			-Basic rank for new guilds has only access to read motd and news tabs
 			
-Add clan and guild bank
+# Add clan and guild bank
 	-Create clan/guild bank inside clan/guild bank tab
 		-Set max inventory of main tab
 		-Add buyable tabs
 			-3 max tabs
 				-Each new tab opened cost more money than last
 				
-Add clan and guild donation system
+# Add clan and guild donation system
 	-Donation button inside guild/clan window
 		-When clicked box pops up with options
 			-Add accept button
 			-Add cancel button
 			-Add amount box
 			
-Add player bank
+# Add player bank
 	-Make npc or clickable location to access bank
 	-Set max inventory of bank
 	-Add buyable tabs
 		-3 max tabs
 			-Each new tab opened cost more money then last
 			
-Add clan hierarchy
+# Add clan hierarchy
 
-Add mines and farms
+# Add mines and farms
 	-Mines
 		-Add locations of mines
 		-Make zone contested
@@ -368,13 +368,13 @@ Add mines and farms
 		-Make farmable
 			-Set what is farmed, how its farmed, amounts, ect
 			
-Add fortifications
+# Add fortifications
 	-Add fortifications
 		-Add rules for where it can be made
 		-Add cost of making
 		-Add rules for it
 		
-Add Castles
+# Add Castles
 	-Clan castles
 		-Make limit on size of castle to never exceed 1/2 of Guild castle minimum size
 		-Make item used to create castle
@@ -390,9 +390,9 @@ Add Castles
 		-Make ability to name castle *or set as guild name space castle*
 		-Set rules for expanding castle
 	
-Add workshops
+# Add workshops
 
-Add blacksmiths
+# Add blacksmiths
 	-Add npc vendor
 		-To be in each Main city and possibly in clan/guild castles?
 	-Add npc inventory
@@ -404,7 +404,7 @@ Add blacksmiths
 		-Clicking repair will repair items at a set cost
 	-Add ability to vendor items for set cost
 	
-Add tailors
+# Add tailors
 	-Add npc vendor
 		-To be in each Main city and possibly in clan/guild castles?
 	-Add npc inventory
@@ -414,7 +414,7 @@ Add tailors
 		-Tailor Jones or whatever
 	-Add ability to vendor items for set cost
 	
-Add Jewelers
+# Add Jewelers
 	-Add npc vendor
 		-To be in each Main city and possibly in clan/guild castles?
 	-Name npc vendor
@@ -424,29 +424,29 @@ Add Jewelers
 		-Buyable items
 			-Set cost of items
 	
-Add guild war ability
+# Add guild war ability
 	-Probably under guild management section somewhere in guild window
 		-Set requirement to be only initiated by guild leaders
 	-Make rules for engagement
 		-IE when/how you are able to attack, do both sides have to agree? ect
 
-Add contested zones
+# Add contested zones
 	-Add contested zones where players can be attacked by other players
 	
-Add pvp zones
+# Add pvp zones
 	-Add strictly pvp zones where if entered is a 100% pvp enabled zone no need to change pvp status
 	
-Add safe zones
+# Add safe zones
 	-Make main cities safe zones
 	-Make any other designated zones safe *such as new player territory *
 	
-Add clan and guild invasion ability
+# Add clan and guild invasion ability
 	-Set rules of engagement
 		-IE what is needed to initiate an attack etc.
 		
-Add brick mining from query
+# Add brick mining from query
 
-Add guard posts/gates
+# Add guard posts/gates
 	-Add Guard posts
 		-To be probably at each of the four corners of a castle
 		-Create rules of being in/near a guard post
@@ -455,23 +455,23 @@ Add guard posts/gates
 		-To have at least one gate on each castle for entry
 			-Make buyable/creatable
 				
-Add respawn ability
+# Add respawn ability
 	-Set rules for respawn
 		-IE After death what happens and how do they respawn
 		-IE After death where do they respawn
 		
-Add npc cities
+# Add npc cities
 	-Class cities?!?!
 		-Mage city
 		-Warrior city
 		-Cleric city
 		
-Add caravan/coach traveling npcs
+# Add caravan/coach traveling npcs
 	-Add npcs in each main city
 	-Add clickable menu for each main city
 	-Add clickable menu for each player city *???*
 	
-Add ability to buy and sell clan/guild cities
+# Add ability to buy and sell clan/guild cities
 	-Make a section in clan/guild window for this
 		-make tab to initiate trade with player being sold to
 		-Make box for money to be entered into
@@ -480,7 +480,7 @@ Add ability to buy and sell clan/guild cities
 		-Make rules for what happens if/when castle is sold
 			-IE if sold old clan/guild name on castle is available to be renamed ect
 
-Add pets
+# Add pets
 	-Add class specific pets *?????*
 		-Cleric pets
 			-Healing/de-buff pets
@@ -489,12 +489,12 @@ Add pets
 		-Mage Pets
 			-Ranged pets
 			
-Add pet combining
+# Add pet combining
 	-Add item or npc for pet combination
 	-Add rules for pet combining
 	-Add new pets that come from combining
 	
-Make pets like black & white
+# Make pets like black & white
 
     
 
