@@ -496,5 +496,10 @@ Add ability to move with wasd
 	
 # Make pets like black & white
 
-    
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/1.jpg)
 
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/2.jpg)
+
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/3.jpg)
+
+![](https://github.com/junior-dev-struggle-bus/hack-n-slash/blob/master/4.jpg)
